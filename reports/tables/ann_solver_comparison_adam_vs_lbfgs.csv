@@ -1,0 +1,7 @@
+﻿dataset,solver_config,mean_test_r2
+0136,adam_with_early_stopping,-5.300908595169411
+0136,lbfgs_no_early_stopping,0.9138669789568195
+0172,adam_with_early_stopping,0.39293286490201784
+0172,lbfgs_no_early_stopping,0.8946263894626261
+3772,adam_with_early_stopping,-8.274471616139213
+3772,lbfgs_no_early_stopping,0.587458998848616

@@ -1,0 +1,56 @@
+﻿dataset,target,model,n_test,pi_confidence,pi_coverage,pi_mean_width,pi_method
+3772,Si Particle Size (um),linear_regression,8,0.95,0.75,0.10024462752046441,bootstrap
+3772,Si Particle Size (um),ridge,8,0.95,0.875,0.09680231935229561,bootstrap
+3772,Si Particle Size (um),elasticnet,8,0.95,0.5,0.1365363969415685,bootstrap
+3772,Si Particle Size (um),svr_rbf,8,0.95,0.375,0.09114164727563459,bootstrap
+3772,Si Particle Size (um),gpr,8,0.95,1.0,0.27537770777252074,gpr_native
+3772,Si Particle Size (um),random_forest,8,0.95,0.875,0.1709248222480645,bootstrap
+3772,Si Particle Size (um),extra_trees,8,0.95,0.75,0.17278826525297664,bootstrap
+3772,Si Particle Size (um),gradient_boosting,8,0.95,0.875,0.17664952627881023,bootstrap
+3772,Si Particle Size (um),xgboost,8,0.95,1.0,0.12025252548046408,bootstrap
+3772,Si Particle Size (um),lightgbm,8,0.95,1.0,0.18046855367895925,bootstrap
+3772,Si Particle Size (um),ann,8,0.95,0.625,0.10220711337189634,bootstrap
+3772,Hardness (HV),linear_regression,8,0.95,0.375,2.6465461971033406,bootstrap
+3772,Hardness (HV),ridge,8,0.95,0.375,2.6222359923824428,bootstrap
+3772,Hardness (HV),elasticnet,8,0.95,0.5,2.6399549414154926,bootstrap
+3772,Hardness (HV),svr_rbf,8,0.95,0.25,4.572808737759059,bootstrap
+3772,Hardness (HV),gpr,8,0.95,0.75,5.160395702310911,gpr_native
+3772,Hardness (HV),random_forest,8,0.95,0.5,5.434937489333587,bootstrap
+3772,Hardness (HV),extra_trees,8,0.95,0.625,5.5046499069940165,bootstrap
+3772,Hardness (HV),gradient_boosting,8,0.95,0.5,5.698684861433982,bootstrap
+3772,Hardness (HV),xgboost,8,0.95,0.5,3.863589334487914,bootstrap
+3772,Hardness (HV),lightgbm,8,0.95,0.5,4.964742327822808,bootstrap
+3772,Hardness (HV),ann,8,0.95,0.75,4.769090482545906,bootstrap
+3772,wear rate,linear_regression,8,0.95,0.75,0.34277907926577944,bootstrap
+3772,wear rate,ridge,8,0.95,0.875,0.33039406026616824,bootstrap
+3772,wear rate,elasticnet,8,0.95,0.75,0.3570236097629865,bootstrap
+3772,wear rate,svr_rbf,8,0.95,0.75,0.4141955722449313,bootstrap
+3772,wear rate,gpr,8,0.95,1.0,0.7779505717438218,gpr_native
+3772,wear rate,random_forest,8,0.95,0.875,0.7103602043725812,bootstrap
+3772,wear rate,extra_trees,8,0.95,0.75,0.735959350446438,bootstrap
+3772,wear rate,gradient_boosting,8,0.95,1.0,0.7103723925023004,bootstrap
+3772,wear rate,xgboost,8,0.95,0.875,0.49785469919443104,bootstrap
+3772,wear rate,lightgbm,8,0.95,1.0,0.7010713373120115,bootstrap
+3772,wear rate,ann,8,0.95,1.0,0.36191189872339835,bootstrap
+3772,Ultimate Compression Strength (MPa),linear_regression,8,0.95,0.625,15.89909843060346,bootstrap
+3772,Ultimate Compression Strength (MPa),ridge,8,0.95,0.625,15.606401019771457,bootstrap
+3772,Ultimate Compression Strength (MPa),elasticnet,8,0.95,0.625,15.496032838163382,bootstrap
+3772,Ultimate Compression Strength (MPa),svr_rbf,8,0.95,0.125,12.078619852719868,bootstrap
+3772,Ultimate Compression Strength (MPa),gpr,8,0.95,0.875,27.135478945446856,gpr_native
+3772,Ultimate Compression Strength (MPa),random_forest,8,0.95,0.875,20.8504629518827,bootstrap
+3772,Ultimate Compression Strength (MPa),extra_trees,8,0.95,0.625,22.010864232886938,bootstrap
+3772,Ultimate Compression Strength (MPa),gradient_boosting,8,0.95,0.875,21.815273276326792,bootstrap
+3772,Ultimate Compression Strength (MPa),xgboost,8,0.95,0.875,17.633300590515134,bootstrap
+3772,Ultimate Compression Strength (MPa),lightgbm,8,0.95,1.0,19.893272749000865,bootstrap
+3772,Ultimate Compression Strength (MPa),ann,8,0.95,0.875,29.354339126297802,bootstrap
+3772,Elongation (%),linear_regression,8,0.95,0.625,4.994360951397349,bootstrap
+3772,Elongation (%),ridge,8,0.95,0.625,4.841812222491157,bootstrap
+3772,Elongation (%),elasticnet,8,0.95,0.5,4.716507339649543,bootstrap
+3772,Elongation (%),svr_rbf,8,0.95,0.75,3.4859859734636944,bootstrap
+3772,Elongation (%),gpr,8,0.95,1.0,10.389390696073306,gpr_native
+3772,Elongation (%),random_forest,8,0.95,0.875,4.838239859384532,bootstrap
+3772,Elongation (%),extra_trees,8,0.95,0.875,5.108507749999995,bootstrap
+3772,Elongation (%),gradient_boosting,8,0.95,0.875,5.664167758524263,bootstrap
+3772,Elongation (%),xgboost,8,0.95,0.875,4.64878941476345,bootstrap
+3772,Elongation (%),lightgbm,8,0.95,0.875,5.5045939925005865,bootstrap
+3772,Elongation (%),ann,8,0.95,0.875,6.566292560036552,bootstrap

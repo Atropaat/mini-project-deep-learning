@@ -1,0 +1,10 @@
+﻿column,shapiro_stat,shapiro_p,shapiro_normal,anderson_stat,anderson_critical_5pct,anderson_normal,ks_stat,ks_p,ks_normal,n_tests_agree_normal
+Tool Shape,0.7931,0.0,False,5.8044,0.749,False,0.2214,0.0014,False,0.0
+Rotational Speed,0.8599,0.0,False,3.385,0.749,False,0.1658,0.0338,False,0.0
+Plunging Speed,0.7884,0.0,False,6.0009,0.749,False,0.2307,0.0008,False,0.0
+Composite Volume Fraction (%),0.6365,0.0,False,12.7697,0.749,False,0.3397,0.0,False,0.0
+Si Particle Size (um),0.8738,0.0,False,3.0992,0.749,False,0.164,0.0368,False,0.0
+Hardness (HV),0.9888,0.7748,True,0.1873,0.749,True,0.0484,0.993,True,3.0
+wear rate,0.9665,0.0521,True,0.6271,0.749,True,0.0828,0.6762,True,3.0
+Ultimate Compression Strength (MPa),0.9931,0.9662,True,0.0923,0.749,True,0.0316,1.0,True,3.0
+Elongation (%),0.9711,0.0962,True,0.5164,0.749,True,0.0977,0.4681,True,3.0

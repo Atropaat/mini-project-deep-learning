@@ -1,0 +1,4 @@
+﻿model,param_name,best_param_value,best_test_r2,overfit_starts_at,max_gap
+gpr,model__alpha,9.999999999999999e-05,0.8888940942441474,10.0,0.628996839968073
+xgboost,model__max_depth,2.0,0.8980548828874595,3.0,0.10079274350630274
+gradient_boosting,model__max_depth,2.0,0.9001715363211167,5.0,0.10493571249907052

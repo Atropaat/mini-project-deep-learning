@@ -1,0 +1,56 @@
+﻿dataset,target,model,n_test,pi_confidence,pi_coverage,pi_mean_width,pi_method
+0172,Si Particle Size (um),linear_regression,15,0.95,0.3333333333333333,0.37825670733762606,bootstrap
+0172,Si Particle Size (um),ridge,15,0.95,0.3333333333333333,0.37336302822715284,bootstrap
+0172,Si Particle Size (um),elasticnet,15,0.95,0.26666666666666666,0.39585911460525797,bootstrap
+0172,Si Particle Size (um),svr_rbf,15,0.95,0.3333333333333333,0.4417771433783824,bootstrap
+0172,Si Particle Size (um),gpr,15,0.95,0.9333333333333333,0.6958465159688737,gpr_native
+0172,Si Particle Size (um),random_forest,15,0.95,0.7333333333333333,0.5865681514210318,bootstrap
+0172,Si Particle Size (um),extra_trees,15,0.95,0.6666666666666666,0.5704310748015878,bootstrap
+0172,Si Particle Size (um),gradient_boosting,15,0.95,0.8666666666666667,0.5500176148263313,bootstrap
+0172,Si Particle Size (um),xgboost,15,0.95,0.8666666666666667,0.48150589548051353,bootstrap
+0172,Si Particle Size (um),lightgbm,15,0.95,0.8666666666666667,0.5947244917053892,bootstrap
+0172,Si Particle Size (um),ann,15,0.95,0.4666666666666667,0.28193571823123487,bootstrap
+0172,Hardness (HV),linear_regression,15,0.95,0.2,1.9228861236071935,bootstrap
+0172,Hardness (HV),ridge,15,0.95,0.2,1.8687848939954184,bootstrap
+0172,Hardness (HV),elasticnet,15,0.95,0.26666666666666666,1.7770094097152926,bootstrap
+0172,Hardness (HV),svr_rbf,15,0.95,0.2,2.747459900936399,bootstrap
+0172,Hardness (HV),gpr,15,0.95,1.0,6.9763498536968465,gpr_native
+0172,Hardness (HV),random_forest,15,0.95,0.8,6.326326654310969,bootstrap
+0172,Hardness (HV),extra_trees,15,0.95,0.8666666666666667,6.79309825793653,bootstrap
+0172,Hardness (HV),gradient_boosting,15,0.95,0.9333333333333333,4.307449722305222,bootstrap
+0172,Hardness (HV),xgboost,15,0.95,0.7333333333333333,3.17168650309245,bootstrap
+0172,Hardness (HV),lightgbm,15,0.95,0.8,4.155027347741316,bootstrap
+0172,Hardness (HV),ann,15,0.95,0.8,4.190504297095521,bootstrap
+0172,wear rate,linear_regression,15,0.95,0.4,0.3221686090905584,bootstrap
+0172,wear rate,ridge,15,0.95,0.4,0.31910236629132666,bootstrap
+0172,wear rate,elasticnet,15,0.95,0.4,0.36542395869997946,bootstrap
+0172,wear rate,svr_rbf,15,0.95,0.4,0.5917917790821704,bootstrap
+0172,wear rate,gpr,15,0.95,1.0,0.9131832446617065,gpr_native
+0172,wear rate,random_forest,15,0.95,0.8666666666666667,0.9825689816607248,bootstrap
+0172,wear rate,extra_trees,15,0.95,0.8,0.9866322649687421,bootstrap
+0172,wear rate,gradient_boosting,15,0.95,1.0,0.6781936902775514,bootstrap
+0172,wear rate,xgboost,15,0.95,0.7333333333333333,0.6244981439908344,bootstrap
+0172,wear rate,lightgbm,15,0.95,0.9333333333333333,0.8005676274038146,bootstrap
+0172,wear rate,ann,15,0.95,0.4,0.34801353366189275,bootstrap
+0172,Ultimate Compression Strength (MPa),linear_regression,15,0.95,0.4,9.010284621166685,bootstrap
+0172,Ultimate Compression Strength (MPa),ridge,15,0.95,0.4666666666666667,8.884388972478023,bootstrap
+0172,Ultimate Compression Strength (MPa),elasticnet,15,0.95,0.4666666666666667,8.749999402767278,bootstrap
+0172,Ultimate Compression Strength (MPa),svr_rbf,15,0.95,0.2,10.541148079666167,bootstrap
+0172,Ultimate Compression Strength (MPa),gpr,15,0.95,1.0,22.85937615568639,gpr_native
+0172,Ultimate Compression Strength (MPa),random_forest,15,0.95,0.6666666666666666,18.85766913072585,bootstrap
+0172,Ultimate Compression Strength (MPa),extra_trees,15,0.95,0.6666666666666666,19.40077538059169,bootstrap
+0172,Ultimate Compression Strength (MPa),gradient_boosting,15,0.95,0.8666666666666667,19.08453287777946,bootstrap
+0172,Ultimate Compression Strength (MPa),xgboost,15,0.95,0.6666666666666666,11.708301010131834,bootstrap
+0172,Ultimate Compression Strength (MPa),lightgbm,15,0.95,0.6666666666666666,14.234651494259815,bootstrap
+0172,Ultimate Compression Strength (MPa),ann,15,0.95,0.8,27.860444544039936,bootstrap
+0172,Elongation (%),linear_regression,15,0.95,0.3333333333333333,2.661478295751133,bootstrap
+0172,Elongation (%),ridge,15,0.95,0.26666666666666666,2.615489097604956,bootstrap
+0172,Elongation (%),elasticnet,15,0.95,0.2,2.5416868100004755,bootstrap
+0172,Elongation (%),svr_rbf,15,0.95,0.4666666666666667,2.689052141776254,bootstrap
+0172,Elongation (%),gpr,15,0.95,0.9333333333333333,8.40452181554207,gpr_native
+0172,Elongation (%),random_forest,15,0.95,0.6,3.6024466841538056,bootstrap
+0172,Elongation (%),extra_trees,15,0.95,0.5333333333333333,4.336514940809877,bootstrap
+0172,Elongation (%),gradient_boosting,15,0.95,0.8,3.965957756465454,bootstrap
+0172,Elongation (%),xgboost,15,0.95,0.6,2.9590073498090104,bootstrap
+0172,Elongation (%),lightgbm,15,0.95,0.8,3.2539486151801364,bootstrap
+0172,Elongation (%),ann,15,0.95,0.9333333333333333,4.969052970061856,bootstrap

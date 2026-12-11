@@ -1,0 +1,37 @@
+﻿feature,importance_mean,importance_std,model,target
+Rotational Speed,1.1689102326771872,0.2222212037656992,gpr,Hardness (HV)
+Tool Shape,0.40651639839604975,0.071557335251897,gpr,Hardness (HV)
+Plunging Speed,0.3905882713666322,0.0597508957924432,gpr,Hardness (HV)
+Composite Volume Fraction (%),0.0,0.0,gpr,Hardness (HV)
+Rotational Speed,1.2011151793254926,0.2249369053969087,xgboost,Hardness (HV)
+Tool Shape,0.40080208099719455,0.06437857448501666,xgboost,Hardness (HV)
+Plunging Speed,0.39719110094782817,0.06077819221368878,xgboost,Hardness (HV)
+Composite Volume Fraction (%),0.0,0.0,xgboost,Hardness (HV)
+Rotational Speed,1.182203046609376,0.2233129575645393,gradient_boosting,Hardness (HV)
+Plunging Speed,0.3946556190161532,0.05929879190377323,gradient_boosting,Hardness (HV)
+Tool Shape,0.3940314446579739,0.0642688532699549,gradient_boosting,Hardness (HV)
+Composite Volume Fraction (%),0.0,0.0,gradient_boosting,Hardness (HV)
+Rotational Speed,1.2648188782378382,0.26009967974939285,gpr,wear rate
+Plunging Speed,0.4987354370403216,0.08012977813667413,gpr,wear rate
+Tool Shape,0.2188661693653076,0.04748639495793849,gpr,wear rate
+Composite Volume Fraction (%),0.0,0.0,gpr,wear rate
+Rotational Speed,1.2846954953613268,0.25883191927273475,xgboost,wear rate
+Plunging Speed,0.5005527259804382,0.08356570850410229,xgboost,wear rate
+Tool Shape,0.19477353404464187,0.035079050222110386,xgboost,wear rate
+Composite Volume Fraction (%),0.0,0.0,xgboost,wear rate
+Rotational Speed,1.336052106105527,0.2656358020732478,gradient_boosting,wear rate
+Plunging Speed,0.5235707368789015,0.08926225163478078,gradient_boosting,wear rate
+Tool Shape,0.1874802338014648,0.0322566489959547,gradient_boosting,wear rate
+Composite Volume Fraction (%),0.0,0.0,gradient_boosting,wear rate
+Rotational Speed,1.7502358908262883,0.3078826966766634,gpr,Elongation (%)
+Plunging Speed,1.1436280564422603,0.20895445245254718,gpr,Elongation (%)
+Tool Shape,0.1926240899615849,0.03939106502526745,gpr,Elongation (%)
+Composite Volume Fraction (%),0.0,0.0,gpr,Elongation (%)
+Rotational Speed,0.02345595939484657,0.005719573057936521,xgboost,Elongation (%)
+Plunging Speed,0.0031479642741345294,0.0020454899557009283,xgboost,Elongation (%)
+Tool Shape,0.0,0.0,xgboost,Elongation (%)
+Composite Volume Fraction (%),0.0,0.0,xgboost,Elongation (%)
+Rotational Speed,0.4301062894564288,0.08329187621725158,gradient_boosting,Elongation (%)
+Plunging Speed,0.14948444378465364,0.0412097089690294,gradient_boosting,Elongation (%)
+Tool Shape,0.0786662073033113,0.03279769202116743,gradient_boosting,Elongation (%)
+Composite Volume Fraction (%),0.0,0.0,gradient_boosting,Elongation (%)

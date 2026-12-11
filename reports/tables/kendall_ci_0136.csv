@@ -1,0 +1,56 @@
+﻿,var_1,var_2,tau,p_value,ci_low,ci_high,n
+0,Tool Shape,Rotational Speed,0.0,1.0,-0.2245,0.2245,36
+1,Tool Shape,Plunging Speed,0.0,1.0,-0.2245,0.2245,36
+2,Tool Shape,Composite Volume Fraction (%),,,,,36
+3,Tool Shape,Si Particle Size (um),-0.2404,0.0717,-0.4411,-0.0168,36
+4,Tool Shape,Hardness (HV),0.3467,0.0093,0.1325,0.53,36
+5,Tool Shape,wear rate,-0.2419,0.0675,-0.4424,-0.0184,36
+6,Tool Shape,Ultimate Compression Strength (MPa),0.3156,0.0173,0.0981,0.5044,36
+7,Tool Shape,Elongation (%),0.1845,0.1675,-0.0418,0.3927,36
+8,Tool Shape,Temperature (°C),-0.1728,0.1916,-0.3825,0.0538,36
+9,Tool Shape,Strain,0.1418,0.2831,-0.0854,0.3551,36
+10,Rotational Speed,Plunging Speed,0.0,1.0,-0.2245,0.2245,36
+11,Rotational Speed,Composite Volume Fraction (%),,,,,36
+12,Rotational Speed,Si Particle Size (um),-0.7676,0.0,-0.8463,-0.6562,36
+13,Rotational Speed,Hardness (HV),0.6026,0.0,0.4373,0.7286,36
+14,Rotational Speed,wear rate,-0.6516,0.0,-0.7643,-0.5003,36
+15,Rotational Speed,Ultimate Compression Strength (MPa),-0.3103,0.0158,-0.5,-0.0922,36
+16,Rotational Speed,Elongation (%),-0.2874,0.0265,-0.4809,-0.0672,36
+17,Rotational Speed,Temperature (°C),0.7295,0.0,0.6039,0.8197,36
+18,Rotational Speed,Strain,0.7301,0.0,0.6047,0.8202,36
+19,Plunging Speed,Composite Volume Fraction (%),,,,,36
+20,Plunging Speed,Si Particle Size (um),0.2346,0.0789,0.0106,0.4361,36
+21,Plunging Speed,Hardness (HV),-0.3428,0.0101,-0.5268,-0.1282,36
+22,Plunging Speed,wear rate,0.3629,0.0061,0.1506,0.5431,36
+23,Plunging Speed,Ultimate Compression Strength (MPa),0.5369,0.0001,0.3552,0.6795,36
+24,Plunging Speed,Elongation (%),0.1883,0.1587,-0.0378,0.3961,36
+25,Plunging Speed,Temperature (°C),-0.3379,0.0107,-0.5228,-0.1227,36
+26,Plunging Speed,Strain,-0.3604,0.0064,-0.5411,-0.1478,36
+27,Composite Volume Fraction (%),Si Particle Size (um),,,,,36
+28,Composite Volume Fraction (%),Hardness (HV),,,,,36
+29,Composite Volume Fraction (%),wear rate,,,,,36
+30,Composite Volume Fraction (%),Ultimate Compression Strength (MPa),,,,,36
+31,Composite Volume Fraction (%),Elongation (%),,,,,36
+32,Composite Volume Fraction (%),Temperature (°C),,,,,36
+33,Composite Volume Fraction (%),Strain,,,,,36
+34,Si Particle Size (um),Hardness (HV),-0.8451,0.0,-0.899,-0.7659,36
+35,Si Particle Size (um),wear rate,0.865,0.0,0.7948,0.9123,36
+36,Si Particle Size (um),Ultimate Compression Strength (MPa),0.3239,0.0061,0.1072,0.5113,36
+37,Si Particle Size (um),Elongation (%),0.2829,0.0174,0.0624,0.4771,36
+38,Si Particle Size (um),Temperature (°C),-0.627,0.0,-0.7465,-0.4685,36
+39,Si Particle Size (um),Strain,-0.8572,0.0,-0.9071,-0.7835,36
+40,Hardness (HV),wear rate,-0.8563,0.0,-0.9065,-0.7821,36
+41,Hardness (HV),Ultimate Compression Strength (MPa),-0.3092,0.0088,-0.4991,-0.091,36
+42,Hardness (HV),Elongation (%),-0.2323,0.0506,-0.4342,-0.0083,36
+43,Hardness (HV),Temperature (°C),0.5446,0.0,0.3647,0.6853,36
+44,Hardness (HV),Strain,0.8004,0.0,0.702,0.8688,36
+45,wear rate,Ultimate Compression Strength (MPa),0.3432,0.0034,0.1286,0.5271,36
+46,wear rate,Elongation (%),0.2705,0.0218,0.049,0.4667,36
+47,wear rate,Temperature (°C),-0.5987,0.0,-0.7257,-0.4323,36
+48,wear rate,Strain,-0.849,0.0,-0.9016,-0.7715,36
+49,Ultimate Compression Strength (MPa),Elongation (%),0.5085,0.0,0.3206,0.6579,36
+50,Ultimate Compression Strength (MPa),Temperature (°C),-0.5954,0.0,-0.7232,-0.4281,36
+51,Ultimate Compression Strength (MPa),Strain,-0.4287,0.0002,-0.5959,-0.2259,36
+52,Elongation (%),Temperature (°C),-0.4509,0.0001,-0.6133,-0.2519,36
+53,Elongation (%),Strain,-0.3409,0.0038,-0.5252,-0.126,36
+54,Temperature (°C),Strain,0.7122,0.0,0.5806,0.8076,36

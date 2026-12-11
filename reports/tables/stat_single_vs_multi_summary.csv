@@ -1,0 +1,2 @@
+﻿n_pairs,n_multi_better,n_single_better,n_tied,mean_diff,median_diff,wilcoxon_statistic,p_value,significant_at_0.05
+165,45,51,69,-0.0217372571363874,0.0,1791.0,0.0497190628494167,True

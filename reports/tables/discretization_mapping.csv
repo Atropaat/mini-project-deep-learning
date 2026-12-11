@@ -1,0 +1,35 @@
+﻿dataset,column,original_value,discrete_level
+0136,Tool Shape,1.0,1
+0136,Tool Shape,2.0,2
+0136,Tool Shape,3.0,3
+0136,Rotational Speed,315.0,1
+0136,Rotational Speed,500.0,2
+0136,Rotational Speed,630.0,3
+0136,Rotational Speed,800.0,4
+0136,Plunging Speed,25.0,1
+0136,Plunging Speed,31.5,2
+0136,Plunging Speed,40.0,3
+0136,Composite Volume Fraction (%),0.0,1
+0172,Tool Shape,1.0,1
+0172,Tool Shape,2.0,2
+0172,Tool Shape,3.0,3
+0172,Rotational Speed,315.0,1
+0172,Rotational Speed,500.0,2
+0172,Rotational Speed,630.0,3
+0172,Rotational Speed,800.0,4
+0172,Plunging Speed,25.0,1
+0172,Plunging Speed,31.5,2
+0172,Plunging Speed,40.0,3
+0172,Composite Volume Fraction (%),0.0,1
+0172,Composite Volume Fraction (%),1.0,2
+3772,Tool Shape,1.0,1
+3772,Tool Shape,2.0,2
+3772,Tool Shape,3.0,3
+3772,Rotational Speed,315.0,1
+3772,Rotational Speed,500.0,2
+3772,Rotational Speed,630.0,3
+3772,Rotational Speed,800.0,4
+3772,Plunging Speed,25.0,1
+3772,Plunging Speed,31.5,2
+3772,Plunging Speed,40.0,3
+3772,Composite Volume Fraction (%),1.0,1

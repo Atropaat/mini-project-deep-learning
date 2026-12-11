@@ -1,0 +1,37 @@
+﻿feature,mean_abs_shap,model,target
+Rotational Speed,3.604606262038331,gpr,Hardness (HV)
+Plunging Speed,2.138049364172602,gpr,Hardness (HV)
+Tool Shape,2.017694629401367,gpr,Hardness (HV)
+Composite Volume Fraction (%),0.0,gpr,Hardness (HV)
+Rotational Speed,3.8070411682128906,xgboost,Hardness (HV)
+Tool Shape,2.232673168182373,xgboost,Hardness (HV)
+Plunging Speed,1.9996610879898071,xgboost,Hardness (HV)
+Composite Volume Fraction (%),0.0,xgboost,Hardness (HV)
+Rotational Speed,3.828386678357652,gradient_boosting,Hardness (HV)
+Tool Shape,2.2126503768814745,gradient_boosting,Hardness (HV)
+Plunging Speed,1.96539461509138,gradient_boosting,Hardness (HV)
+Composite Volume Fraction (%),0.0,gradient_boosting,Hardness (HV)
+Rotational Speed,0.6443195231033669,gpr,wear rate
+Plunging Speed,0.42153624790514577,gpr,wear rate
+Tool Shape,0.2575220055154159,gpr,wear rate
+Composite Volume Fraction (%),0.0,gpr,wear rate
+Rotational Speed,0.686903178691864,xgboost,wear rate
+Plunging Speed,0.38852599263191223,xgboost,wear rate
+Tool Shape,0.24855507910251617,xgboost,wear rate
+Composite Volume Fraction (%),0.0,xgboost,wear rate
+Rotational Speed,0.7185830035504104,gradient_boosting,wear rate
+Plunging Speed,0.4102552794369054,gradient_boosting,wear rate
+Tool Shape,0.2582537080334922,gradient_boosting,wear rate
+Composite Volume Fraction (%),0.0,gradient_boosting,wear rate
+Rotational Speed,1.7197109832584447,gpr,Elongation (%)
+Plunging Speed,1.1615494391319834,gpr,Elongation (%)
+Tool Shape,0.6036534359681222,gpr,Elongation (%)
+Composite Volume Fraction (%),0.0,gpr,Elongation (%)
+Rotational Speed,0.06183737516403198,xgboost,Elongation (%)
+Plunging Speed,0.0117683419957757,xgboost,Elongation (%)
+Tool Shape,0.0,xgboost,Elongation (%)
+Composite Volume Fraction (%),0.0,xgboost,Elongation (%)
+Rotational Speed,0.7051524180476534,gradient_boosting,Elongation (%)
+Plunging Speed,0.3496008853141173,gradient_boosting,Elongation (%)
+Tool Shape,0.34058887630321655,gradient_boosting,Elongation (%)
+Composite Volume Fraction (%),0.0,gradient_boosting,Elongation (%)

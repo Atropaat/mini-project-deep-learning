@@ -1,0 +1,37 @@
+﻿,var_1,var_2,coefficient,p_value,significant
+0,Tool Shape,Rotational Speed,0.0,1.0,False
+1,Tool Shape,Plunging Speed,0.0,1.0,False
+2,Tool Shape,Composite Volume Fraction (%),0.0,1.0,False
+3,Tool Shape,Si Particle Size (um),-0.1564,0.1896,False
+4,Tool Shape,Hardness (HV),0.3871,0.0008,True
+5,Tool Shape,wear rate,-0.1793,0.1319,False
+6,Tool Shape,Ultimate Compression Strength (MPa),0.3397,0.0035,True
+7,Tool Shape,Elongation (%),0.1859,0.1179,False
+8,Rotational Speed,Plunging Speed,0.0,1.0,False
+9,Rotational Speed,Composite Volume Fraction (%),0.0,1.0,False
+10,Rotational Speed,Si Particle Size (um),-0.4628,0.0,True
+11,Rotational Speed,Hardness (HV),0.689,0.0,True
+12,Rotational Speed,wear rate,-0.4253,0.0002,True
+13,Rotational Speed,Ultimate Compression Strength (MPa),-0.3471,0.0028,True
+14,Rotational Speed,Elongation (%),-0.3302,0.0046,True
+15,Plunging Speed,Composite Volume Fraction (%),0.0,1.0,False
+16,Plunging Speed,Si Particle Size (um),0.1556,0.192,False
+17,Plunging Speed,Hardness (HV),-0.3757,0.0011,True
+18,Plunging Speed,wear rate,0.2587,0.0282,True
+19,Plunging Speed,Ultimate Compression Strength (MPa),0.5612,0.0,True
+20,Plunging Speed,Elongation (%),0.2633,0.0254,True
+21,Composite Volume Fraction (%),Si Particle Size (um),-0.8536,0.0,True
+22,Composite Volume Fraction (%),Hardness (HV),0.3927,0.0006,True
+23,Composite Volume Fraction (%),wear rate,-0.8381,0.0,True
+24,Composite Volume Fraction (%),Ultimate Compression Strength (MPa),0.4913,0.0,True
+25,Composite Volume Fraction (%),Elongation (%),0.3444,0.003,True
+26,Si Particle Size (um),Hardness (HV),-0.7877,0.0,True
+27,Si Particle Size (um),wear rate,0.9868,0.0,True
+28,Si Particle Size (um),Ultimate Compression Strength (MPa),-0.2166,0.0676,False
+29,Si Particle Size (um),Elongation (%),-0.1119,0.3495,False
+30,Hardness (HV),wear rate,-0.8096,0.0,True
+31,Hardness (HV),Ultimate Compression Strength (MPa),-0.1499,0.2088,False
+32,Hardness (HV),Elongation (%),-0.1439,0.2279,False
+33,wear rate,Ultimate Compression Strength (MPa),-0.1818,0.1264,False
+34,wear rate,Elongation (%),-0.111,0.3531,False
+35,Ultimate Compression Strength (MPa),Elongation (%),0.7134,0.0,True
